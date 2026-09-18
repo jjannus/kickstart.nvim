@@ -841,6 +841,7 @@ do
     formatters_by_ft = {
       htmldjango = { 'djlint' },
       json = { 'fixjson' },
+      sh = { 'shfmt', 'shellcheck' },
       xml = { 'xmllint' },
       yaml = { 'yamlfmt' },
 
